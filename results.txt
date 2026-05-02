@@ -1,0 +1,59 @@
+======================================================================
+RESULTS  --  Bank Statement Parsing & Reconciliation Pipeline
+======================================================================
+Dataset: 3 firms x 3 bank formats = 9 statement files
+Total unique transactions: 835
+Total unique invoices: 377
+
+  companyA: regime=910, transactions=405, invoices=148
+  companyB: regime=100_300, transactions=289, invoices=150
+  companyC: regime=910, transactions=141, invoices=79
+
+----------------------------------------------------------------------
+[1] PARSING ACCURACY
+  BankA: row-coverage=0.9605, field-level correctness=0.9485  (parsed 802/835)
+  BankB: row-coverage=1.0000, field-level correctness=1.0000  (parsed 835/835)
+  BankC: row-coverage=1.0000, field-level correctness=1.0000  (parsed 835/835)
+
+----------------------------------------------------------------------
+[2] BIN/IIN REGEX EXTRACTION
+  Overall: precision=0.9778, recall=0.6646, F1=0.7913
+  Confusion: TP=1189 FP=27 FN=600 TN=656
+    BankA: P=0.9772, R=0.6604
+    BankB: P=0.9781, R=0.6667
+    BankC: P=0.9781, R=0.6667
+
+----------------------------------------------------------------------
+[3] PAYMENT-TO-INVOICE MATCHING
+  threshold=0.30: P=0.5717, R=0.8230, F1=0.6747  (TP=279 FP=209 FN=60 TN=254)
+  threshold=0.40: P=0.7797, R=0.7935, F1=0.7865  (TP=269 FP=76 FN=70 TN=387)
+  threshold=0.50: P=0.9805, R=0.7404, F1=0.8437  (TP=251 FP=5 FN=88 TN=458)
+  threshold=0.55: P=1.0000, R=0.7257, F1=0.8410  (TP=246 FP=0 FN=93 TN=463)
+  threshold=0.60: P=1.0000, R=0.7227, F1=0.8390  (TP=245 FP=0 FN=94 TN=463)
+  threshold=0.70: P=1.0000, R=0.7080, F1=0.8290  (TP=240 FP=0 FN=99 TN=463)
+  threshold=0.80: P=1.0000, R=0.6991, F1=0.8229  (TP=237 FP=0 FN=102 TN=463)
+  threshold=0.90: P=1.0000, R=0.3864, F1=0.5574  (TP=131 FP=0 FN=208 TN=463)
+  best F1 = 0.8437 at threshold 0.5
+
+----------------------------------------------------------------------
+[4] FNO CLASSIFICATION
+  Overall accuracy: 0.9327  (N = 802)
+  Macro precision: 0.8929
+  Macro recall:    0.9295
+  Macro F1:        0.9020
+    companyA: accuracy=0.9378  (N=386)
+    companyB: accuracy=0.9113  (N=282)
+    companyC: accuracy=0.9627  (N=134)
+
+----------------------------------------------------------------------
+[5] THROUGHPUT / TIME-SAVINGS  (manual baseline = 45s per row)
+  BankA: rows=802, automated=39.0ms, manual=10.03h, speed-up=924,235x
+  BankB: rows=835, automated=71.7ms, manual=10.44h, speed-up=524,265x
+  BankC: rows=835, automated=7.7ms, manual=10.44h, speed-up=4,875,650x
+
+----------------------------------------------------------------------
+[6] END-TO-END AUTOMATION RATE
+  671/802 = 0.8367  (transactions correctly classified AND, where applicable, correctly linked)
+
+======================================================================
+Figures saved to /Users/aminekka/Downloads/Telegram Desktop/figures

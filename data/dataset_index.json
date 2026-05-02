@@ -1,0 +1,102 @@
+{
+  "firms": {
+    "companyA": {
+      "tax_regime": "910",
+      "n_invoices": 148,
+      "n_transactions": 405,
+      "bank_files": {
+        "BankA": "companyA_BankA.txt",
+        "BankB": "companyA_BankB.xlsx",
+        "BankC": "companyA_BankC.csv"
+      },
+      "invoice_ground_truth": "companyA_invoices.json"
+    },
+    "companyB": {
+      "tax_regime": "100_300",
+      "n_invoices": 150,
+      "n_transactions": 289,
+      "bank_files": {
+        "BankA": "companyB_BankA.txt",
+        "BankB": "companyB_BankB.xlsx",
+        "BankC": "companyB_BankC.csv"
+      },
+      "invoice_ground_truth": "companyB_invoices.json"
+    },
+    "companyC": {
+      "tax_regime": "910",
+      "n_invoices": 79,
+      "n_transactions": 141,
+      "bank_files": {
+        "BankA": "companyC_BankA.txt",
+        "BankB": "companyC_BankB.xlsx",
+        "BankC": "companyC_BankC.csv"
+      },
+      "invoice_ground_truth": "companyC_invoices.json"
+    }
+  },
+  "files": [
+    {
+      "firm": "companyA",
+      "bank": "BankA",
+      "statement": "companyA_BankA.txt",
+      "ground_truth": "companyA_BankA_ground_truth.json",
+      "n_transactions": 405
+    },
+    {
+      "firm": "companyA",
+      "bank": "BankB",
+      "statement": "companyA_BankB.xlsx",
+      "ground_truth": "companyA_BankB_ground_truth.json",
+      "n_transactions": 405
+    },
+    {
+      "firm": "companyA",
+      "bank": "BankC",
+      "statement": "companyA_BankC.csv",
+      "ground_truth": "companyA_BankC_ground_truth.json",
+      "n_transactions": 405
+    },
+    {
+      "firm": "companyB",
+      "bank": "BankA",
+      "statement": "companyB_BankA.txt",
+      "ground_truth": "companyB_BankA_ground_truth.json",
+      "n_transactions": 289
+    },
+    {
+      "firm": "companyB",
+      "bank": "BankB",
+      "statement": "companyB_BankB.xlsx",
+      "ground_truth": "companyB_BankB_ground_truth.json",
+      "n_transactions": 289
+    },
+    {
+      "firm": "companyB",
+      "bank": "BankC",
+      "statement": "companyB_BankC.csv",
+      "ground_truth": "companyB_BankC_ground_truth.json",
+      "n_transactions": 289
+    },
+    {
+      "firm": "companyC",
+      "bank": "BankA",
+      "statement": "companyC_BankA.txt",
+      "ground_truth": "companyC_BankA_ground_truth.json",
+      "n_transactions": 141
+    },
+    {
+      "firm": "companyC",
+      "bank": "BankB",
+      "statement": "companyC_BankB.xlsx",
+      "ground_truth": "companyC_BankB_ground_truth.json",
+      "n_transactions": 141
+    },
+    {
+      "firm": "companyC",
+      "bank": "BankC",
+      "statement": "companyC_BankC.csv",
+      "ground_truth": "companyC_BankC_ground_truth.json",
+      "n_transactions": 141
+    }
+  ]
+}

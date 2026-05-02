@@ -1,0 +1,1271 @@
+[
+  {
+    "tx_id": "companyC-tx-00105",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -6800.0,
+    "true_date": "2026-01-03",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00004",
+    "true_bin": "625880137302",
+    "true_invoice_id": "INV-40371",
+    "true_fno_category": "910_revenue",
+    "true_amount": 56700.0,
+    "true_date": "2026-01-10",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00012",
+    "true_bin": "493481340609",
+    "true_invoice_id": "BILL-72940",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -515400.0,
+    "true_date": "2026-01-10",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00014",
+    "true_bin": "165646788519",
+    "true_invoice_id": "BILL-64498",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -733600.0,
+    "true_date": "2026-01-11",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00103",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -6500.0,
+    "true_date": "2026-01-11",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00106",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -6800.0,
+    "true_date": "2026-01-11",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00009",
+    "true_bin": "625880137302",
+    "true_invoice_id": "INV-99034",
+    "true_fno_category": "910_revenue",
+    "true_amount": 105400.0,
+    "true_date": "2026-01-16",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00007",
+    "true_bin": "196845970016",
+    "true_invoice_id": "INV-80222",
+    "true_fno_category": "910_revenue",
+    "true_amount": 36900.0,
+    "true_date": "2026-01-17",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00003",
+    "true_bin": "058820236474",
+    "true_invoice_id": "INV-96881",
+    "true_fno_category": "910_revenue",
+    "true_amount": 52300.0,
+    "true_date": "2026-01-18",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00102",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -7200.0,
+    "true_date": "2026-01-18",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00006",
+    "true_bin": "058820236474",
+    "true_invoice_id": "INV-74726",
+    "true_fno_category": "910_revenue",
+    "true_amount": 39000.0,
+    "true_date": "2026-01-20",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00002",
+    "true_bin": "625880137302",
+    "true_invoice_id": "INV-41000",
+    "true_fno_category": "910_revenue",
+    "true_amount": 80100.0,
+    "true_date": "2026-01-21",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00013",
+    "true_bin": "902437330888",
+    "true_invoice_id": "BILL-28755",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -620000.0,
+    "true_date": "2026-01-22",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00078",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -215400.0,
+    "true_date": "2026-01-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00079",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -160700.0,
+    "true_date": "2026-01-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00080",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -102200.0,
+    "true_date": "2026-01-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00081",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -122800.0,
+    "true_date": "2026-01-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00104",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -5800.0,
+    "true_date": "2026-01-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00005",
+    "true_bin": "278380958171",
+    "true_invoice_id": "INV-75288",
+    "true_fno_category": "910_revenue",
+    "true_amount": 79400.0,
+    "true_date": "2026-01-26",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00072",
+    "true_bin": "575244364409",
+    "true_invoice_id": null,
+    "true_fno_category": "200_salary",
+    "true_amount": -259200.0,
+    "true_date": "2026-01-26",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00127",
+    "true_bin": null,
+    "true_invoice_id": null,
+    "true_fno_category": "internal_transfer",
+    "true_amount": -1004900.0,
+    "true_date": "2026-01-27",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00001",
+    "true_bin": "317851344201",
+    "true_invoice_id": "INV-63353",
+    "true_fno_category": "910_revenue",
+    "true_amount": 114800.0,
+    "true_date": "2026-01-28",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00008",
+    "true_bin": "100371152317",
+    "true_invoice_id": "INV-50062",
+    "true_fno_category": "910_revenue",
+    "true_amount": 100000.0,
+    "true_date": "2026-01-30",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00129",
+    "true_bin": null,
+    "true_invoice_id": null,
+    "true_fno_category": "internal_transfer",
+    "true_amount": 609500.0,
+    "true_date": "2026-01-30",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00010",
+    "true_bin": "493481340609",
+    "true_invoice_id": "BILL-55620",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -664400.0,
+    "true_date": "2026-01-31",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00011",
+    "true_bin": "867630106659",
+    "true_invoice_id": "BILL-67662",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -629500.0,
+    "true_date": "2026-02-07",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00138",
+    "true_bin": null,
+    "true_invoice_id": null,
+    "true_fno_category": "other",
+    "true_amount": -124200.0,
+    "true_date": "2026-02-08",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00137",
+    "true_bin": null,
+    "true_invoice_id": null,
+    "true_fno_category": "other",
+    "true_amount": -47200.0,
+    "true_date": "2026-02-11",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00139",
+    "true_bin": null,
+    "true_invoice_id": null,
+    "true_fno_category": "other",
+    "true_amount": 131500.0,
+    "true_date": "2026-02-11",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00131",
+    "true_bin": "764448061423",
+    "true_invoice_id": null,
+    "true_fno_category": "910_revenue",
+    "true_amount": 561400.0,
+    "true_date": "2026-02-13",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00135",
+    "true_bin": null,
+    "true_invoice_id": null,
+    "true_fno_category": "other",
+    "true_amount": 198300.0,
+    "true_date": "2026-02-14",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00107",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -700.0,
+    "true_date": "2026-02-16",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00108",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -4700.0,
+    "true_date": "2026-02-17",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00018",
+    "true_bin": "278380958171",
+    "true_invoice_id": "INV-20502",
+    "true_fno_category": "910_revenue",
+    "true_amount": 138500.0,
+    "true_date": "2026-02-20",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00020",
+    "true_bin": "493481340609",
+    "true_invoice_id": "BILL-36676",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -93400.0,
+    "true_date": "2026-02-20",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00016",
+    "true_bin": "729740613144",
+    "true_invoice_id": "INV-16380",
+    "true_fno_category": "910_revenue",
+    "true_amount": 237200.0,
+    "true_date": "2026-02-22",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00082",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -158800.0,
+    "true_date": "2026-02-23",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00083",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -117000.0,
+    "true_date": "2026-02-23",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00084",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -100300.0,
+    "true_date": "2026-02-23",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00085",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -53500.0,
+    "true_date": "2026-02-23",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00073",
+    "true_bin": "575244364409",
+    "true_invoice_id": null,
+    "true_fno_category": "200_salary",
+    "true_amount": -259200.0,
+    "true_date": "2026-02-25",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00017",
+    "true_bin": "729740613144",
+    "true_invoice_id": "INV-39896",
+    "true_fno_category": "910_revenue",
+    "true_amount": 109100.0,
+    "true_date": "2026-02-27",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00022",
+    "true_bin": "493481340609",
+    "true_invoice_id": "BILL-11473",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -352100.0,
+    "true_date": "2026-02-27",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00015",
+    "true_bin": "058820236474",
+    "true_invoice_id": "INV-35298",
+    "true_fno_category": "910_revenue",
+    "true_amount": 118100.0,
+    "true_date": "2026-02-28",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00021",
+    "true_bin": "902437330888",
+    "true_invoice_id": "BILL-49130",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -776900.0,
+    "true_date": "2026-03-02",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00133",
+    "true_bin": "100371152317",
+    "true_invoice_id": null,
+    "true_fno_category": "910_revenue",
+    "true_amount": 388300.0,
+    "true_date": "2026-03-06",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00125",
+    "true_bin": "493481340609",
+    "true_invoice_id": null,
+    "true_fno_category": "refund_in",
+    "true_amount": 130200.0,
+    "true_date": "2026-03-08",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00019",
+    "true_bin": "625880137302",
+    "true_invoice_id": "INV-57048",
+    "true_fno_category": "910_revenue",
+    "true_amount": 100400.0,
+    "true_date": "2026-03-14",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00029",
+    "true_bin": "058820236474",
+    "true_invoice_id": "INV-57700",
+    "true_fno_category": "910_revenue",
+    "true_amount": 126200.0,
+    "true_date": "2026-03-14",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00023",
+    "true_bin": "196845970016",
+    "true_invoice_id": "INV-94147",
+    "true_fno_category": "910_revenue",
+    "true_amount": 64900.0,
+    "true_date": "2026-03-17",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00027",
+    "true_bin": "196845970016",
+    "true_invoice_id": "INV-13082",
+    "true_fno_category": "910_revenue",
+    "true_amount": 143800.0,
+    "true_date": "2026-03-18",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00033",
+    "true_bin": "902437330888",
+    "true_invoice_id": "BILL-35893",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -668600.0,
+    "true_date": "2026-03-22",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00034",
+    "true_bin": "902437330888",
+    "true_invoice_id": "BILL-23590",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -461800.0,
+    "true_date": "2026-03-22",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00109",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -7500.0,
+    "true_date": "2026-03-22",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00032",
+    "true_bin": "493481340609",
+    "true_invoice_id": "BILL-38074",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -796800.0,
+    "true_date": "2026-03-25",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00086",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -143700.0,
+    "true_date": "2026-03-25",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00087",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -214100.0,
+    "true_date": "2026-03-25",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00088",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -170500.0,
+    "true_date": "2026-03-25",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00089",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -238400.0,
+    "true_date": "2026-03-25",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00025",
+    "true_bin": "764448061423",
+    "true_invoice_id": "INV-99878",
+    "true_fno_category": "910_revenue",
+    "true_amount": 57800.0,
+    "true_date": "2026-03-27",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00074",
+    "true_bin": "575244364409",
+    "true_invoice_id": null,
+    "true_fno_category": "200_salary",
+    "true_amount": -178200.0,
+    "true_date": "2026-03-27",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00026",
+    "true_bin": "729740613144",
+    "true_invoice_id": "INV-17218",
+    "true_fno_category": "910_revenue",
+    "true_amount": 86700.0,
+    "true_date": "2026-03-28",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00110",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -2300.0,
+    "true_date": "2026-03-28",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00140",
+    "true_bin": null,
+    "true_invoice_id": null,
+    "true_fno_category": "other",
+    "true_amount": -183700.0,
+    "true_date": "2026-03-30",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00031",
+    "true_bin": "674551345470",
+    "true_invoice_id": "BILL-84768",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -240100.0,
+    "true_date": "2026-03-31",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00024",
+    "true_bin": "773461807531",
+    "true_invoice_id": "INV-63929",
+    "true_fno_category": "910_revenue",
+    "true_amount": 96700.0,
+    "true_date": "2026-04-04",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00132",
+    "true_bin": "100371152317",
+    "true_invoice_id": null,
+    "true_fno_category": "910_revenue",
+    "true_amount": 450800.0,
+    "true_date": "2026-04-06",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00049",
+    "true_bin": "674551345470",
+    "true_invoice_id": "BILL-57454",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -166800.0,
+    "true_date": "2026-04-07",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00043",
+    "true_bin": "100371152317",
+    "true_invoice_id": "INV-62546",
+    "true_fno_category": "910_revenue",
+    "true_amount": 54500.0,
+    "true_date": "2026-04-08",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00030",
+    "true_bin": "674551345470",
+    "true_invoice_id": "BILL-76868",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -361200.0,
+    "true_date": "2026-04-10",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00123",
+    "true_bin": "165646788519",
+    "true_invoice_id": null,
+    "true_fno_category": "refund_in",
+    "true_amount": 40200.0,
+    "true_date": "2026-04-11",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00136",
+    "true_bin": null,
+    "true_invoice_id": null,
+    "true_fno_category": "other",
+    "true_amount": 154200.0,
+    "true_date": "2026-04-11",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00036",
+    "true_bin": "625880137302",
+    "true_invoice_id": "INV-51901",
+    "true_fno_category": "910_revenue",
+    "true_amount": 56300.0,
+    "true_date": "2026-04-14",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00035",
+    "true_bin": "100371152317",
+    "true_invoice_id": "INV-98857",
+    "true_fno_category": "910_revenue",
+    "true_amount": 94700.0,
+    "true_date": "2026-04-16",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00037",
+    "true_bin": "196845970016",
+    "true_invoice_id": "INV-13502",
+    "true_fno_category": "910_revenue",
+    "true_amount": 46800.0,
+    "true_date": "2026-04-17",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00112",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -1900.0,
+    "true_date": "2026-04-17",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00028",
+    "true_bin": "317851344201",
+    "true_invoice_id": "INV-13903",
+    "true_fno_category": "910_revenue",
+    "true_amount": 143100.0,
+    "true_date": "2026-04-18",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00111",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -7200.0,
+    "true_date": "2026-04-18",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00048",
+    "true_bin": "493481340609",
+    "true_invoice_id": "BILL-58068",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -71500.0,
+    "true_date": "2026-04-22",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00047",
+    "true_bin": "674551345470",
+    "true_invoice_id": "BILL-64502",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -738100.0,
+    "true_date": "2026-04-23",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00051",
+    "true_bin": "674551345470",
+    "true_invoice_id": "BILL-71077",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -364900.0,
+    "true_date": "2026-04-23",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00038",
+    "true_bin": "317851344201",
+    "true_invoice_id": "INV-43009",
+    "true_fno_category": "910_revenue",
+    "true_amount": 41000.0,
+    "true_date": "2026-04-24",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00039",
+    "true_bin": "764448061423",
+    "true_invoice_id": "INV-96960",
+    "true_fno_category": "910_revenue",
+    "true_amount": 88300.0,
+    "true_date": "2026-04-24",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00044",
+    "true_bin": "729740613144",
+    "true_invoice_id": "INV-87954",
+    "true_fno_category": "910_revenue",
+    "true_amount": 51400.0,
+    "true_date": "2026-04-24",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00090",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -142800.0,
+    "true_date": "2026-04-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00091",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -117700.0,
+    "true_date": "2026-04-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00092",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -176800.0,
+    "true_date": "2026-04-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00093",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -138200.0,
+    "true_date": "2026-04-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00075",
+    "true_bin": "575244364409",
+    "true_invoice_id": null,
+    "true_fno_category": "200_salary",
+    "true_amount": -145800.0,
+    "true_date": "2026-04-26",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00042",
+    "true_bin": "058820236474",
+    "true_invoice_id": "INV-26829",
+    "true_fno_category": "910_revenue",
+    "true_amount": 64800.0,
+    "true_date": "2026-05-01",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00115",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -1100.0,
+    "true_date": "2026-05-02",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00041",
+    "true_bin": "278380958171",
+    "true_invoice_id": "INV-75968",
+    "true_fno_category": "910_revenue",
+    "true_amount": 117400.0,
+    "true_date": "2026-05-04",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00050",
+    "true_bin": "165646788519",
+    "true_invoice_id": "BILL-83107",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -250900.0,
+    "true_date": "2026-05-04",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00122",
+    "true_bin": "058820236474",
+    "true_invoice_id": null,
+    "true_fno_category": "refund_out",
+    "true_amount": -265100.0,
+    "true_date": "2026-05-04",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00126",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_refund",
+    "true_amount": 36100.0,
+    "true_date": "2026-05-05",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00040",
+    "true_bin": "278380958171",
+    "true_invoice_id": "INV-35318",
+    "true_fno_category": "910_revenue",
+    "true_amount": 54800.0,
+    "true_date": "2026-05-06",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00045",
+    "true_bin": "165646788519",
+    "true_invoice_id": "BILL-83778",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -458900.0,
+    "true_date": "2026-05-08",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00141",
+    "true_bin": null,
+    "true_invoice_id": null,
+    "true_fno_category": "other",
+    "true_amount": 167500.0,
+    "true_date": "2026-05-09",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00046",
+    "true_bin": "493481340609",
+    "true_invoice_id": "BILL-30231",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -596800.0,
+    "true_date": "2026-05-11",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00052",
+    "true_bin": "773461807531",
+    "true_invoice_id": "INV-73101",
+    "true_fno_category": "910_revenue",
+    "true_amount": 126800.0,
+    "true_date": "2026-05-11",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00134",
+    "true_bin": "100371152317",
+    "true_invoice_id": null,
+    "true_fno_category": "910_revenue",
+    "true_amount": 389900.0,
+    "true_date": "2026-05-11",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00062",
+    "true_bin": "493481340609",
+    "true_invoice_id": "BILL-85202",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -439900.0,
+    "true_date": "2026-05-14",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00060",
+    "true_bin": "165646788519",
+    "true_invoice_id": "BILL-62863",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -362500.0,
+    "true_date": "2026-05-21",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00113",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -7600.0,
+    "true_date": "2026-05-22",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00116",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -1400.0,
+    "true_date": "2026-05-22",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00054",
+    "true_bin": "278380958171",
+    "true_invoice_id": "INV-66173",
+    "true_fno_category": "910_revenue",
+    "true_amount": 139600.0,
+    "true_date": "2026-05-23",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00055",
+    "true_bin": "764448061423",
+    "true_invoice_id": "INV-66988",
+    "true_fno_category": "910_revenue",
+    "true_amount": 129700.0,
+    "true_date": "2026-05-24",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00094",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -74800.0,
+    "true_date": "2026-05-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00095",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -105700.0,
+    "true_date": "2026-05-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00096",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -180100.0,
+    "true_date": "2026-05-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00097",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -248700.0,
+    "true_date": "2026-05-24",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00076",
+    "true_bin": "575244364409",
+    "true_invoice_id": null,
+    "true_fno_category": "200_salary",
+    "true_amount": -324000.0,
+    "true_date": "2026-05-26",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00114",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -7900.0,
+    "true_date": "2026-05-26",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00057",
+    "true_bin": "764448061423",
+    "true_invoice_id": "INV-89925",
+    "true_fno_category": "910_revenue",
+    "true_amount": 121800.0,
+    "true_date": "2026-05-27",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00128",
+    "true_bin": null,
+    "true_invoice_id": null,
+    "true_fno_category": "internal_transfer",
+    "true_amount": -1236300.0,
+    "true_date": "2026-05-29",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00053",
+    "true_bin": "317851344201",
+    "true_invoice_id": "INV-15930",
+    "true_fno_category": "910_revenue",
+    "true_amount": 138900.0,
+    "true_date": "2026-05-31",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00121",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -5300.0,
+    "true_date": "2026-05-31",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00124",
+    "true_bin": "165646788519",
+    "true_invoice_id": null,
+    "true_fno_category": "refund_in",
+    "true_amount": 118100.0,
+    "true_date": "2026-05-31",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00056",
+    "true_bin": "729740613144",
+    "true_invoice_id": "INV-13508",
+    "true_fno_category": "910_revenue",
+    "true_amount": 84300.0,
+    "true_date": "2026-06-01",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00117",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -2700.0,
+    "true_date": "2026-06-01",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00061",
+    "true_bin": "493481340609",
+    "true_invoice_id": "BILL-79765",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -419900.0,
+    "true_date": "2026-06-02",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00119",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -1300.0,
+    "true_date": "2026-06-05",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00059",
+    "true_bin": "674551345470",
+    "true_invoice_id": "BILL-63018",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -500500.0,
+    "true_date": "2026-06-06",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00070",
+    "true_bin": "493481340609",
+    "true_invoice_id": "BILL-84908",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -260300.0,
+    "true_date": "2026-06-11",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00130",
+    "true_bin": null,
+    "true_invoice_id": null,
+    "true_fno_category": "internal_transfer",
+    "true_amount": 399200.0,
+    "true_date": "2026-06-11",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00058",
+    "true_bin": "165646788519",
+    "true_invoice_id": "BILL-54692",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -452800.0,
+    "true_date": "2026-06-12",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00068",
+    "true_bin": "165646788519",
+    "true_invoice_id": "BILL-72578",
+    "true_fno_category": "910_expense_goods",
+    "true_amount": -202700.0,
+    "true_date": "2026-06-15",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00069",
+    "true_bin": "867630106659",
+    "true_invoice_id": "BILL-24046",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -639000.0,
+    "true_date": "2026-06-17",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00071",
+    "true_bin": "493481340609",
+    "true_invoice_id": "BILL-95671",
+    "true_fno_category": "910_expense_services",
+    "true_amount": -144800.0,
+    "true_date": "2026-06-21",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00118",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -5300.0,
+    "true_date": "2026-06-21",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00063",
+    "true_bin": "625880137302",
+    "true_invoice_id": "INV-10224",
+    "true_fno_category": "910_revenue",
+    "true_amount": 144700.0,
+    "true_date": "2026-06-23",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00098",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -96200.0,
+    "true_date": "2026-06-23",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00099",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -134900.0,
+    "true_date": "2026-06-23",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00100",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -189300.0,
+    "true_date": "2026-06-23",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00101",
+    "true_bin": "940140000582",
+    "true_invoice_id": null,
+    "true_fno_category": "tax_payment",
+    "true_amount": -96400.0,
+    "true_date": "2026-06-23",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00120",
+    "true_bin": "000000000000",
+    "true_invoice_id": null,
+    "true_fno_category": "bank_fee",
+    "true_amount": -800.0,
+    "true_date": "2026-06-23",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00064",
+    "true_bin": "764448061423",
+    "true_invoice_id": "INV-94499",
+    "true_fno_category": "910_revenue",
+    "true_amount": 161200.0,
+    "true_date": "2026-06-24",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00077",
+    "true_bin": "575244364409",
+    "true_invoice_id": null,
+    "true_fno_category": "200_salary",
+    "true_amount": -259200.0,
+    "true_date": "2026-06-25",
+    "true_direction": "debit"
+  },
+  {
+    "tx_id": "companyC-tx-00065",
+    "true_bin": "625880137302",
+    "true_invoice_id": "INV-32823",
+    "true_fno_category": "910_revenue",
+    "true_amount": 180500.0,
+    "true_date": "2026-06-27",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00066",
+    "true_bin": "773461807531",
+    "true_invoice_id": "INV-50799",
+    "true_fno_category": "910_revenue",
+    "true_amount": 132000.0,
+    "true_date": "2026-07-01",
+    "true_direction": "credit"
+  },
+  {
+    "tx_id": "companyC-tx-00067",
+    "true_bin": "764448061423",
+    "true_invoice_id": "INV-37318",
+    "true_fno_category": "910_revenue",
+    "true_amount": 105000.0,
+    "true_date": "2026-07-10",
+    "true_direction": "credit"
+  }
+]

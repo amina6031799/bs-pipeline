@@ -1,0 +1,1202 @@
+[
+  {
+    "invoice_id": "INV-53480",
+    "counterparty_bin": "199187459949",
+    "counterparty_name": "companyB_customer_002",
+    "issue_date": "2026-01-02",
+    "expected_amount": 597800.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-87296",
+    "counterparty_bin": "177395576870",
+    "counterparty_name": "companyB_customer_003",
+    "issue_date": "2026-01-28",
+    "expected_amount": 826500.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-29244",
+    "counterparty_bin": "275398440407",
+    "counterparty_name": "companyB_customer_000",
+    "issue_date": "2026-01-01",
+    "expected_amount": 807100.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-29383",
+    "counterparty_bin": "254529907894",
+    "counterparty_name": "companyB_customer_010",
+    "issue_date": "2026-01-01",
+    "expected_amount": 945200.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-64977",
+    "counterparty_bin": "667041598052",
+    "counterparty_name": "companyB_customer_025",
+    "issue_date": "2026-01-11",
+    "expected_amount": 719400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-36889",
+    "counterparty_bin": "136420943295",
+    "counterparty_name": "companyB_customer_015",
+    "issue_date": "2026-01-10",
+    "expected_amount": 929400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-22004",
+    "counterparty_bin": "738380922663",
+    "counterparty_name": "companyB_customer_017",
+    "issue_date": "2026-01-15",
+    "expected_amount": 987000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-27770",
+    "counterparty_bin": "194424587294",
+    "counterparty_name": "companyB_customer_011",
+    "issue_date": "2026-01-16",
+    "expected_amount": 762600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-56657",
+    "counterparty_bin": "811637186788",
+    "counterparty_name": "companyB_customer_005",
+    "issue_date": "2026-01-17",
+    "expected_amount": 939100.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-38171",
+    "counterparty_bin": "936096957886",
+    "counterparty_name": "companyB_customer_007",
+    "issue_date": "2026-01-03",
+    "expected_amount": 712600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-58361",
+    "counterparty_bin": "687013029524",
+    "counterparty_name": "companyB_customer_016",
+    "issue_date": "2026-01-22",
+    "expected_amount": 859000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-15201",
+    "counterparty_bin": "787773397296",
+    "counterparty_name": "companyB_customer_024",
+    "issue_date": "2026-01-06",
+    "expected_amount": 693600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-18282",
+    "counterparty_bin": "447917902236",
+    "counterparty_name": "companyB_customer_030",
+    "issue_date": "2026-01-22",
+    "expected_amount": 904100.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-15271",
+    "counterparty_bin": "766962047956",
+    "counterparty_name": "companyB_customer_006",
+    "issue_date": "2026-01-14",
+    "expected_amount": 1009600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "BILL-15591",
+    "counterparty_bin": "420971486148",
+    "counterparty_name": "companyB_supplier_010",
+    "issue_date": "2026-01-07",
+    "expected_amount": 737300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-53022",
+    "counterparty_bin": "161930839720",
+    "counterparty_name": "companyB_supplier_002",
+    "issue_date": "2026-01-18",
+    "expected_amount": 89300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-86270",
+    "counterparty_bin": "125349868204",
+    "counterparty_name": "companyB_supplier_007",
+    "issue_date": "2026-01-04",
+    "expected_amount": 431700.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-11824",
+    "counterparty_bin": "086804941228",
+    "counterparty_name": "companyB_supplier_001",
+    "issue_date": "2026-01-08",
+    "expected_amount": 146700.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-50333",
+    "counterparty_bin": "664500303261",
+    "counterparty_name": "companyB_supplier_018",
+    "issue_date": "2026-01-15",
+    "expected_amount": 159900.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-22497",
+    "counterparty_bin": "845615015400",
+    "counterparty_name": "companyB_supplier_013",
+    "issue_date": "2026-01-08",
+    "expected_amount": 210100.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-66223",
+    "counterparty_bin": "338400301792",
+    "counterparty_name": "companyB_supplier_011",
+    "issue_date": "2026-01-13",
+    "expected_amount": 256300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-43657",
+    "counterparty_bin": "438352053963",
+    "counterparty_name": "companyB_supplier_015",
+    "issue_date": "2026-01-06",
+    "expected_amount": 105300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-85335",
+    "counterparty_bin": "114555184546",
+    "counterparty_name": "companyB_supplier_009",
+    "issue_date": "2026-01-17",
+    "expected_amount": 727800.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-90964",
+    "counterparty_bin": "471629798843",
+    "counterparty_name": "companyB_supplier_021",
+    "issue_date": "2026-01-06",
+    "expected_amount": 733800.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-89006",
+    "counterparty_bin": "040086835552",
+    "counterparty_name": "companyB_supplier_014",
+    "issue_date": "2026-01-16",
+    "expected_amount": 327200.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-71552",
+    "counterparty_bin": "471629798843",
+    "counterparty_name": "companyB_supplier_021",
+    "issue_date": "2026-01-26",
+    "expected_amount": 511900.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-24103",
+    "counterparty_bin": "471629798843",
+    "counterparty_name": "companyB_supplier_021",
+    "issue_date": "2026-01-08",
+    "expected_amount": 119500.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-23739",
+    "counterparty_bin": "148608672818",
+    "counterparty_name": "companyB_supplier_000",
+    "issue_date": "2026-01-25",
+    "expected_amount": 104800.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "INV-75154",
+    "counterparty_bin": "254529907894",
+    "counterparty_name": "companyB_customer_010",
+    "issue_date": "2026-02-25",
+    "expected_amount": 818700.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-30711",
+    "counterparty_bin": "936096957886",
+    "counterparty_name": "companyB_customer_007",
+    "issue_date": "2026-02-03",
+    "expected_amount": 806000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-24975",
+    "counterparty_bin": "693510148778",
+    "counterparty_name": "companyB_customer_021",
+    "issue_date": "2026-02-06",
+    "expected_amount": 740500.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-69423",
+    "counterparty_bin": "119739433455",
+    "counterparty_name": "companyB_customer_032",
+    "issue_date": "2026-02-25",
+    "expected_amount": 785600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-27844",
+    "counterparty_bin": "169842356618",
+    "counterparty_name": "companyB_customer_012",
+    "issue_date": "2026-02-24",
+    "expected_amount": 930800.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-19763",
+    "counterparty_bin": "834925856868",
+    "counterparty_name": "companyB_customer_001",
+    "issue_date": "2026-02-04",
+    "expected_amount": 746400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-94459",
+    "counterparty_bin": "834925856868",
+    "counterparty_name": "companyB_customer_001",
+    "issue_date": "2026-02-17",
+    "expected_amount": 842000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-54220",
+    "counterparty_bin": "275398440407",
+    "counterparty_name": "companyB_customer_000",
+    "issue_date": "2026-02-26",
+    "expected_amount": 879800.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-38833",
+    "counterparty_bin": "177395576870",
+    "counterparty_name": "companyB_customer_003",
+    "issue_date": "2026-02-18",
+    "expected_amount": 506400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-63120",
+    "counterparty_bin": "175976399854",
+    "counterparty_name": "companyB_customer_020",
+    "issue_date": "2026-02-04",
+    "expected_amount": 879400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-66206",
+    "counterparty_bin": "322143862912",
+    "counterparty_name": "companyB_customer_026",
+    "issue_date": "2026-02-18",
+    "expected_amount": 590900.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-60235",
+    "counterparty_bin": "239135186393",
+    "counterparty_name": "companyB_customer_033",
+    "issue_date": "2026-02-22",
+    "expected_amount": 816000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-43679",
+    "counterparty_bin": "239135186393",
+    "counterparty_name": "companyB_customer_033",
+    "issue_date": "2026-02-07",
+    "expected_amount": 745500.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-22628",
+    "counterparty_bin": "004568991671",
+    "counterparty_name": "companyB_customer_031",
+    "issue_date": "2026-02-12",
+    "expected_amount": 785600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-10028",
+    "counterparty_bin": "119739433455",
+    "counterparty_name": "companyB_customer_032",
+    "issue_date": "2026-02-10",
+    "expected_amount": 720500.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-64098",
+    "counterparty_bin": "571595334175",
+    "counterparty_name": "companyB_customer_028",
+    "issue_date": "2026-02-15",
+    "expected_amount": 898100.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "BILL-89375",
+    "counterparty_bin": "161930839720",
+    "counterparty_name": "companyB_supplier_002",
+    "issue_date": "2026-02-25",
+    "expected_amount": 283400.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-84337",
+    "counterparty_bin": "501109703865",
+    "counterparty_name": "companyB_supplier_005",
+    "issue_date": "2026-02-09",
+    "expected_amount": 545200.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-81419",
+    "counterparty_bin": "664500303261",
+    "counterparty_name": "companyB_supplier_018",
+    "issue_date": "2026-02-27",
+    "expected_amount": 82500.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-14157",
+    "counterparty_bin": "086804941228",
+    "counterparty_name": "companyB_supplier_001",
+    "issue_date": "2026-02-25",
+    "expected_amount": 621000.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-71583",
+    "counterparty_bin": "420971486148",
+    "counterparty_name": "companyB_supplier_010",
+    "issue_date": "2026-02-08",
+    "expected_amount": 383600.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-90389",
+    "counterparty_bin": "040086835552",
+    "counterparty_name": "companyB_supplier_014",
+    "issue_date": "2026-02-17",
+    "expected_amount": 163300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-87668",
+    "counterparty_bin": "955822656378",
+    "counterparty_name": "companyB_supplier_004",
+    "issue_date": "2026-02-14",
+    "expected_amount": 515200.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "INV-69849",
+    "counterparty_bin": "322143862912",
+    "counterparty_name": "companyB_customer_026",
+    "issue_date": "2026-03-10",
+    "expected_amount": 548700.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-22333",
+    "counterparty_bin": "571595334175",
+    "counterparty_name": "companyB_customer_028",
+    "issue_date": "2026-03-02",
+    "expected_amount": 856000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-81436",
+    "counterparty_bin": "811637186788",
+    "counterparty_name": "companyB_customer_005",
+    "issue_date": "2026-03-06",
+    "expected_amount": 850900.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-50423",
+    "counterparty_bin": "693510148778",
+    "counterparty_name": "companyB_customer_021",
+    "issue_date": "2026-03-04",
+    "expected_amount": 571000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-11962",
+    "counterparty_bin": "136420943295",
+    "counterparty_name": "companyB_customer_015",
+    "issue_date": "2026-03-27",
+    "expected_amount": 589600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-69986",
+    "counterparty_bin": "742326458667",
+    "counterparty_name": "companyB_customer_008",
+    "issue_date": "2026-03-29",
+    "expected_amount": 549900.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-43193",
+    "counterparty_bin": "194424587294",
+    "counterparty_name": "companyB_customer_011",
+    "issue_date": "2026-03-09",
+    "expected_amount": 638400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-36433",
+    "counterparty_bin": "571595334175",
+    "counterparty_name": "companyB_customer_028",
+    "issue_date": "2026-03-24",
+    "expected_amount": 663000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-90358",
+    "counterparty_bin": "127789248487",
+    "counterparty_name": "companyB_customer_029",
+    "issue_date": "2026-03-27",
+    "expected_amount": 717800.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-50816",
+    "counterparty_bin": "738380922663",
+    "counterparty_name": "companyB_customer_017",
+    "issue_date": "2026-03-24",
+    "expected_amount": 872400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-44991",
+    "counterparty_bin": "336697166705",
+    "counterparty_name": "companyB_customer_019",
+    "issue_date": "2026-03-14",
+    "expected_amount": 616500.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-24458",
+    "counterparty_bin": "973134267505",
+    "counterparty_name": "companyB_customer_014",
+    "issue_date": "2026-03-22",
+    "expected_amount": 609000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-85203",
+    "counterparty_bin": "834925856868",
+    "counterparty_name": "companyB_customer_001",
+    "issue_date": "2026-03-16",
+    "expected_amount": 486800.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-27991",
+    "counterparty_bin": "199187459949",
+    "counterparty_name": "companyB_customer_002",
+    "issue_date": "2026-03-27",
+    "expected_amount": 811300.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-98783",
+    "counterparty_bin": "687013029524",
+    "counterparty_name": "companyB_customer_016",
+    "issue_date": "2026-03-17",
+    "expected_amount": 478300.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-76662",
+    "counterparty_bin": "169842356618",
+    "counterparty_name": "companyB_customer_012",
+    "issue_date": "2026-03-06",
+    "expected_amount": 687300.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-17098",
+    "counterparty_bin": "693510148778",
+    "counterparty_name": "companyB_customer_021",
+    "issue_date": "2026-03-12",
+    "expected_amount": 621900.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "BILL-98866",
+    "counterparty_bin": "185578876847",
+    "counterparty_name": "companyB_supplier_003",
+    "issue_date": "2026-03-28",
+    "expected_amount": 307800.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-22946",
+    "counterparty_bin": "332899845702",
+    "counterparty_name": "companyB_supplier_020",
+    "issue_date": "2026-03-29",
+    "expected_amount": 334000.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-74012",
+    "counterparty_bin": "420971486148",
+    "counterparty_name": "companyB_supplier_010",
+    "issue_date": "2026-03-24",
+    "expected_amount": 557400.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-48602",
+    "counterparty_bin": "536978273865",
+    "counterparty_name": "companyB_supplier_016",
+    "issue_date": "2026-03-19",
+    "expected_amount": 570200.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-47456",
+    "counterparty_bin": "338400301792",
+    "counterparty_name": "companyB_supplier_011",
+    "issue_date": "2026-03-11",
+    "expected_amount": 267300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-53427",
+    "counterparty_bin": "845615015400",
+    "counterparty_name": "companyB_supplier_013",
+    "issue_date": "2026-03-16",
+    "expected_amount": 217300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "INV-70246",
+    "counterparty_bin": "571595334175",
+    "counterparty_name": "companyB_customer_028",
+    "issue_date": "2026-04-10",
+    "expected_amount": 1333500.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-94870",
+    "counterparty_bin": "136420943295",
+    "counterparty_name": "companyB_customer_015",
+    "issue_date": "2026-04-23",
+    "expected_amount": 1047600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-32398",
+    "counterparty_bin": "175976399854",
+    "counterparty_name": "companyB_customer_020",
+    "issue_date": "2026-04-14",
+    "expected_amount": 955400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-46115",
+    "counterparty_bin": "062797084423",
+    "counterparty_name": "companyB_customer_013",
+    "issue_date": "2026-04-17",
+    "expected_amount": 954800.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-86519",
+    "counterparty_bin": "447917902236",
+    "counterparty_name": "companyB_customer_030",
+    "issue_date": "2026-04-05",
+    "expected_amount": 902400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-25775",
+    "counterparty_bin": "275398440407",
+    "counterparty_name": "companyB_customer_000",
+    "issue_date": "2026-04-20",
+    "expected_amount": 1185300.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-16399",
+    "counterparty_bin": "127789248487",
+    "counterparty_name": "companyB_customer_029",
+    "issue_date": "2026-04-06",
+    "expected_amount": 944900.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-71378",
+    "counterparty_bin": "802478843346",
+    "counterparty_name": "companyB_customer_009",
+    "issue_date": "2026-04-02",
+    "expected_amount": 1215900.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-29645",
+    "counterparty_bin": "834925856868",
+    "counterparty_name": "companyB_customer_001",
+    "issue_date": "2026-04-06",
+    "expected_amount": 1015500.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-59449",
+    "counterparty_bin": "455585098208",
+    "counterparty_name": "companyB_customer_004",
+    "issue_date": "2026-04-05",
+    "expected_amount": 863700.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-47402",
+    "counterparty_bin": "811637186788",
+    "counterparty_name": "companyB_customer_005",
+    "issue_date": "2026-04-05",
+    "expected_amount": 742000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "BILL-40121",
+    "counterparty_bin": "642681138620",
+    "counterparty_name": "companyB_supplier_019",
+    "issue_date": "2026-04-04",
+    "expected_amount": 266100.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-10107",
+    "counterparty_bin": "161930839720",
+    "counterparty_name": "companyB_supplier_002",
+    "issue_date": "2026-04-01",
+    "expected_amount": 703700.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-58556",
+    "counterparty_bin": "845615015400",
+    "counterparty_name": "companyB_supplier_013",
+    "issue_date": "2026-04-21",
+    "expected_amount": 97500.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-32180",
+    "counterparty_bin": "659742483389",
+    "counterparty_name": "companyB_supplier_008",
+    "issue_date": "2026-04-12",
+    "expected_amount": 527800.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-78656",
+    "counterparty_bin": "420971486148",
+    "counterparty_name": "companyB_supplier_010",
+    "issue_date": "2026-04-11",
+    "expected_amount": 546200.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-16922",
+    "counterparty_bin": "185578876847",
+    "counterparty_name": "companyB_supplier_003",
+    "issue_date": "2026-04-17",
+    "expected_amount": 626300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-64033",
+    "counterparty_bin": "471629798843",
+    "counterparty_name": "companyB_supplier_021",
+    "issue_date": "2026-04-05",
+    "expected_amount": 777200.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-37424",
+    "counterparty_bin": "659742483389",
+    "counterparty_name": "companyB_supplier_008",
+    "issue_date": "2026-04-14",
+    "expected_amount": 792300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-16157",
+    "counterparty_bin": "148608672818",
+    "counterparty_name": "companyB_supplier_000",
+    "issue_date": "2026-04-12",
+    "expected_amount": 674800.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-84747",
+    "counterparty_bin": "578836804797",
+    "counterparty_name": "companyB_supplier_017",
+    "issue_date": "2026-04-06",
+    "expected_amount": 706400.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-78062",
+    "counterparty_bin": "338400301792",
+    "counterparty_name": "companyB_supplier_011",
+    "issue_date": "2026-04-02",
+    "expected_amount": 412600.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-57202",
+    "counterparty_bin": "962133250408",
+    "counterparty_name": "companyB_supplier_012",
+    "issue_date": "2026-04-15",
+    "expected_amount": 572800.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-41324",
+    "counterparty_bin": "114555184546",
+    "counterparty_name": "companyB_supplier_009",
+    "issue_date": "2026-04-25",
+    "expected_amount": 699400.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-38424",
+    "counterparty_bin": "420971486148",
+    "counterparty_name": "companyB_supplier_010",
+    "issue_date": "2026-04-06",
+    "expected_amount": 749000.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-66970",
+    "counterparty_bin": "578836804797",
+    "counterparty_name": "companyB_supplier_017",
+    "issue_date": "2026-04-21",
+    "expected_amount": 309000.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "INV-66822",
+    "counterparty_bin": "336697166705",
+    "counterparty_name": "companyB_customer_019",
+    "issue_date": "2026-05-04",
+    "expected_amount": 1090400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-51194",
+    "counterparty_bin": "480367838103",
+    "counterparty_name": "companyB_customer_034",
+    "issue_date": "2026-05-03",
+    "expected_amount": 680400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-43870",
+    "counterparty_bin": "480658802905",
+    "counterparty_name": "companyB_customer_027",
+    "issue_date": "2026-05-12",
+    "expected_amount": 813500.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-67110",
+    "counterparty_bin": "169842356618",
+    "counterparty_name": "companyB_customer_012",
+    "issue_date": "2026-05-19",
+    "expected_amount": 1120200.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-11295",
+    "counterparty_bin": "455585098208",
+    "counterparty_name": "companyB_customer_004",
+    "issue_date": "2026-05-25",
+    "expected_amount": 1170700.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-77798",
+    "counterparty_bin": "254529907894",
+    "counterparty_name": "companyB_customer_010",
+    "issue_date": "2026-05-16",
+    "expected_amount": 1247600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-39838",
+    "counterparty_bin": "936096957886",
+    "counterparty_name": "companyB_customer_007",
+    "issue_date": "2026-05-05",
+    "expected_amount": 1049000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-92244",
+    "counterparty_bin": "936096957886",
+    "counterparty_name": "companyB_customer_007",
+    "issue_date": "2026-05-18",
+    "expected_amount": 1085200.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-70481",
+    "counterparty_bin": "936096957886",
+    "counterparty_name": "companyB_customer_007",
+    "issue_date": "2026-05-19",
+    "expected_amount": 1166400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-66935",
+    "counterparty_bin": "199187459949",
+    "counterparty_name": "companyB_customer_002",
+    "issue_date": "2026-05-23",
+    "expected_amount": 824700.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-36159",
+    "counterparty_bin": "062797084423",
+    "counterparty_name": "companyB_customer_013",
+    "issue_date": "2026-05-26",
+    "expected_amount": 887200.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-32357",
+    "counterparty_bin": "455585098208",
+    "counterparty_name": "companyB_customer_004",
+    "issue_date": "2026-05-14",
+    "expected_amount": 1126700.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "BILL-24940",
+    "counterparty_bin": "338400301792",
+    "counterparty_name": "companyB_supplier_011",
+    "issue_date": "2026-05-26",
+    "expected_amount": 294900.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-19426",
+    "counterparty_bin": "536978273865",
+    "counterparty_name": "companyB_supplier_016",
+    "issue_date": "2026-05-17",
+    "expected_amount": 107300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-62041",
+    "counterparty_bin": "471629798843",
+    "counterparty_name": "companyB_supplier_021",
+    "issue_date": "2026-05-04",
+    "expected_amount": 547400.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-17635",
+    "counterparty_bin": "659742483389",
+    "counterparty_name": "companyB_supplier_008",
+    "issue_date": "2026-05-03",
+    "expected_amount": 488300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-57528",
+    "counterparty_bin": "873528354210",
+    "counterparty_name": "companyB_supplier_006",
+    "issue_date": "2026-05-01",
+    "expected_amount": 519300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-27528",
+    "counterparty_bin": "659742483389",
+    "counterparty_name": "companyB_supplier_008",
+    "issue_date": "2026-05-04",
+    "expected_amount": 735700.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-38566",
+    "counterparty_bin": "114555184546",
+    "counterparty_name": "companyB_supplier_009",
+    "issue_date": "2026-05-12",
+    "expected_amount": 772500.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-96618",
+    "counterparty_bin": "873528354210",
+    "counterparty_name": "companyB_supplier_006",
+    "issue_date": "2026-05-04",
+    "expected_amount": 344300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-91634",
+    "counterparty_bin": "338400301792",
+    "counterparty_name": "companyB_supplier_011",
+    "issue_date": "2026-05-21",
+    "expected_amount": 788300.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "INV-76837",
+    "counterparty_bin": "787773397296",
+    "counterparty_name": "companyB_customer_024",
+    "issue_date": "2026-06-07",
+    "expected_amount": 518300.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-10525",
+    "counterparty_bin": "336697166705",
+    "counterparty_name": "companyB_customer_019",
+    "issue_date": "2026-06-15",
+    "expected_amount": 568600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-11078",
+    "counterparty_bin": "117628620323",
+    "counterparty_name": "companyB_customer_022",
+    "issue_date": "2026-06-22",
+    "expected_amount": 788900.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-23288",
+    "counterparty_bin": "136420943295",
+    "counterparty_name": "companyB_customer_015",
+    "issue_date": "2026-06-23",
+    "expected_amount": 822600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-41401",
+    "counterparty_bin": "455585098208",
+    "counterparty_name": "companyB_customer_004",
+    "issue_date": "2026-06-21",
+    "expected_amount": 475400.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-78223",
+    "counterparty_bin": "175976399854",
+    "counterparty_name": "companyB_customer_020",
+    "issue_date": "2026-06-05",
+    "expected_amount": 566500.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-10990",
+    "counterparty_bin": "802478843346",
+    "counterparty_name": "companyB_customer_009",
+    "issue_date": "2026-06-09",
+    "expected_amount": 495200.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-36303",
+    "counterparty_bin": "480658802905",
+    "counterparty_name": "companyB_customer_027",
+    "issue_date": "2026-06-27",
+    "expected_amount": 600800.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-71365",
+    "counterparty_bin": "936096957886",
+    "counterparty_name": "companyB_customer_007",
+    "issue_date": "2026-06-24",
+    "expected_amount": 874600.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-78676",
+    "counterparty_bin": "177395576870",
+    "counterparty_name": "companyB_customer_003",
+    "issue_date": "2026-06-20",
+    "expected_amount": 865200.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-14391",
+    "counterparty_bin": "175976399854",
+    "counterparty_name": "companyB_customer_020",
+    "issue_date": "2026-06-07",
+    "expected_amount": 792000.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-83201",
+    "counterparty_bin": "177395576870",
+    "counterparty_name": "companyB_customer_003",
+    "issue_date": "2026-06-09",
+    "expected_amount": 586200.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-72292",
+    "counterparty_bin": "693510148778",
+    "counterparty_name": "companyB_customer_021",
+    "issue_date": "2026-06-15",
+    "expected_amount": 834200.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-47045",
+    "counterparty_bin": "834925856868",
+    "counterparty_name": "companyB_customer_001",
+    "issue_date": "2026-06-01",
+    "expected_amount": 778700.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-17481",
+    "counterparty_bin": "199187459949",
+    "counterparty_name": "companyB_customer_002",
+    "issue_date": "2026-06-08",
+    "expected_amount": 474500.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-40959",
+    "counterparty_bin": "834925856868",
+    "counterparty_name": "companyB_customer_001",
+    "issue_date": "2026-06-17",
+    "expected_amount": 621700.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "INV-82402",
+    "counterparty_bin": "004568991671",
+    "counterparty_name": "companyB_customer_031",
+    "issue_date": "2026-06-16",
+    "expected_amount": 573300.0,
+    "direction": "incoming"
+  },
+  {
+    "invoice_id": "BILL-17520",
+    "counterparty_bin": "845615015400",
+    "counterparty_name": "companyB_supplier_013",
+    "issue_date": "2026-06-03",
+    "expected_amount": 761600.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-95904",
+    "counterparty_bin": "955822656378",
+    "counterparty_name": "companyB_supplier_004",
+    "issue_date": "2026-06-14",
+    "expected_amount": 536700.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-88568",
+    "counterparty_bin": "185578876847",
+    "counterparty_name": "companyB_supplier_003",
+    "issue_date": "2026-06-15",
+    "expected_amount": 126200.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-89963",
+    "counterparty_bin": "501109703865",
+    "counterparty_name": "companyB_supplier_005",
+    "issue_date": "2026-06-21",
+    "expected_amount": 399900.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-84575",
+    "counterparty_bin": "578836804797",
+    "counterparty_name": "companyB_supplier_017",
+    "issue_date": "2026-06-19",
+    "expected_amount": 380100.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-97074",
+    "counterparty_bin": "471629798843",
+    "counterparty_name": "companyB_supplier_021",
+    "issue_date": "2026-06-13",
+    "expected_amount": 70500.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-28539",
+    "counterparty_bin": "332899845702",
+    "counterparty_name": "companyB_supplier_020",
+    "issue_date": "2026-06-17",
+    "expected_amount": 279100.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-57402",
+    "counterparty_bin": "086804941228",
+    "counterparty_name": "companyB_supplier_001",
+    "issue_date": "2026-06-01",
+    "expected_amount": 483800.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-74240",
+    "counterparty_bin": "438352053963",
+    "counterparty_name": "companyB_supplier_015",
+    "issue_date": "2026-05-31",
+    "expected_amount": 467900.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-32199",
+    "counterparty_bin": "161930839720",
+    "counterparty_name": "companyB_supplier_002",
+    "issue_date": "2026-06-26",
+    "expected_amount": 106500.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-18678",
+    "counterparty_bin": "536978273865",
+    "counterparty_name": "companyB_supplier_016",
+    "issue_date": "2026-06-05",
+    "expected_amount": 181700.0,
+    "direction": "outgoing"
+  },
+  {
+    "invoice_id": "BILL-16263",
+    "counterparty_bin": "040086835552",
+    "counterparty_name": "companyB_supplier_014",
+    "issue_date": "2026-06-16",
+    "expected_amount": 528900.0,
+    "direction": "outgoing"
+  }
+]
